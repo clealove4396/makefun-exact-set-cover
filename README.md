@@ -1,5 +1,7 @@
 # Exact Set Cover Benchmark (Python)
 
+[![make.fun competition](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+
 Entry for the make.fun competition
 [Exact Set Cover Benchmark (Python)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918).
 
